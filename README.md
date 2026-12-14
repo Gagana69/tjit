@@ -1,4 +1,4 @@
-# tjit
+tjit
 cse
 hello
 hi
